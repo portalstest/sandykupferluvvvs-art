@@ -1,0 +1,352 @@
+/* ==========================================================================
+   SANDY KUPFER — HANDWRITTEN ARCHIVAL ACCORDION
+   - Pure #ffffff canvas, #000000 ink, #0000ff electric-blue active/hover accent
+   - Left-aligned handwritten document sheet using Sandy's actual handwriting
+   - 5 inline expandable accordions with minimal '+' / '–' indicator
+   - Zero extra typed text; clean 2-column photo grids + Quick View lightbox
+   ========================================================================== */
+
+:root {
+  --bg: #ffffff;
+  --ink: #000000;
+  --accent: #0000ff;
+  --lightbox-bg: rgba(255, 255, 255, 0.96);
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --sheet-scale: 1.5;
+  --pad-x: 28px;
+  --pad-top: 24px;
+  --pad-bottom: 72px;
+  --blue-ink-filter: brightness(0) saturate(100%) invert(8%) sepia(100%) saturate(7480%) hue-rotate(247deg) brightness(96%) contrast(144%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.35;
+  overflow-x: hidden;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Main Handwritten Sheet Column ---------- */
+
+.sheet-page {
+  width: 100%;
+  padding: var(--pad-top) var(--pad-x) var(--pad-bottom);
+}
+
+.sheet-block {
+  display: block;
+  margin: 0;
+}
+
+.sheet-img {
+  display: block;
+  width: calc(var(--w) * var(--sheet-scale));
+  max-width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+  user-select: none;
+}
+
+/* ---------- Expandable Handwritten Lines ---------- */
+
+.expandable-section {
+  display: block;
+}
+
+.expand-trigger {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 2px 0 4px 0;
+  margin: 0;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  max-width: 100%;
+  transition: border-color 150ms cubic-bezier(0.22, 1, 0.36, 1), color 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.expand-trigger:hover,
+.expand-trigger:focus-visible,
+.expand-trigger[aria-expanded="true"] {
+  border-bottom-color: var(--accent);
+}
+
+.expand-trigger:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.expand-trigger:hover .sheet-img,
+.expand-trigger:focus-visible .sheet-img,
+.expand-trigger[aria-expanded="true"] .sheet-img {
+  filter: var(--blue-ink-filter);
+}
+
+.expand-symbol {
+  flex-shrink: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.1;
+  font-weight: 400;
+  color: var(--ink);
+  width: 12px;
+  text-align: center;
+  margin-top: 2px;
+  transition: color 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.expand-trigger:hover .expand-symbol,
+.expand-trigger:focus-visible .expand-symbol,
+.expand-trigger[aria-expanded="true"] .expand-symbol {
+  color: var(--accent);
+}
+
+/* ---------- Inline Accordion Panel & Clean 2-Column Photo Grid ---------- */
+
+.expand-panel {
+  overflow: hidden;
+  padding: 20px 0 28px 0;
+}
+
+.expand-panel[hidden] {
+  display: none;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+  width: 100%;
+  max-width: 920px;
+}
+
+.photo-btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+  transition: opacity 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.photo-btn:hover {
+  opacity: 0.9;
+}
+
+.photo-btn:active {
+  opacity: 0.7;
+}
+
+.photo-btn img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: transparent;
+}
+
+.empty-note {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink);
+  letter-spacing: 0.01em;
+}
+
+/* ---------- Clickable Handwritten Contacts ---------- */
+
+.contacts-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.contact-link {
+  display: inline-block;
+  padding: 2px 0;
+  border-bottom: 1px solid transparent;
+  text-decoration: none;
+  transition: border-color 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.contact-link:hover,
+.contact-link:focus-visible {
+  border-bottom-color: var(--accent);
+}
+
+.contact-link:hover .sheet-img,
+.contact-link:focus-visible .sheet-img {
+  filter: var(--blue-ink-filter);
+}
+
+/* ---------- Quick View Lightbox (PhotoSwipe-style) ---------- */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: var(--lightbox-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 64px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lightbox.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.lightbox-stage {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 90vw;
+  max-height: 88vh;
+}
+
+.lightbox-stage img {
+  max-width: 100%;
+  max-height: 76vh;
+  width: auto;
+  height: auto;
+  flex-shrink: 0;
+  object-fit: contain;
+  background: transparent;
+}
+
+.lightbox-caption {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.lightbox-counter {
+  margin-top: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+.lightbox-close,
+.lightbox-arrow {
+  position: fixed;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  padding: 10px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lightbox-close:hover,
+.lightbox-arrow:hover {
+  opacity: 0.55;
+}
+
+.lightbox-close {
+  top: 16px;
+  right: 16px;
+}
+
+.lightbox-prev {
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lightbox-next {
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* ---------- Responsive (Mobile <= 680px) ---------- */
+
+@media (max-width: 680px) {
+  :root {
+    --pad-x: 16px;
+    --pad-top: 18px;
+    /* Scale proportionally so the 384px handwritten sheet fits comfortably inside viewport */
+    --sheet-scale: calc((100vw - 32px) / 384);
+  }
+
+  .photo-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .expand-trigger {
+    gap: 6px;
+  }
+
+  .lightbox {
+    padding: 56px 16px 24px;
+  }
+
+  .lightbox-prev {
+    left: 4px;
+  }
+
+  .lightbox-next {
+    right: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .expand-trigger,
+  .expand-symbol,
+  .photo-btn,
+  .contact-link,
+  .lightbox,
+  .lightbox-close,
+  .lightbox-arrow {
+    transition: none;
+  }
+}
