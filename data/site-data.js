@@ -2,7 +2,7 @@ export const SHEET_BLOCKS = [
   {
     "id": "bio",
     "type": "static",
-    "img": "assets/handwritten/01-bio.png",
+    "img": "assets/handwritten/01-bio.png?v=2",
     "natW": 384,
     "natH": 211,
     "gapAfter": 18,
@@ -11,7 +11,7 @@ export const SHEET_BLOCKS = [
   {
     "id": "selected-works",
     "type": "expandable",
-    "img": "assets/handwritten/02-selected-works.png",
+    "img": "assets/handwritten/02-selected-works.png?v=2",
     "natW": 140,
     "natH": 21,
     "gapAfter": 14,
@@ -532,7 +532,7 @@ export const SHEET_BLOCKS = [
   {
     "id": "install-shots-label",
     "type": "static",
-    "img": "assets/handwritten/03-install-shots-label.png",
+    "img": "assets/handwritten/03-install-shots-label.png?v=2",
     "natW": 272,
     "natH": 25,
     "gapAfter": 16,
@@ -541,7 +541,7 @@ export const SHEET_BLOCKS = [
   {
     "id": "never-forget-to-remember",
     "type": "expandable",
-    "img": "assets/handwritten/04-never-forget.png",
+    "img": "assets/handwritten/04-never-forget.png?v=2",
     "natW": 274,
     "natH": 43,
     "gapAfter": 14,
@@ -622,7 +622,7 @@ export const SHEET_BLOCKS = [
   {
     "id": "shadow-boxing",
     "type": "expandable",
-    "img": "assets/handwritten/05-shadow-boxing.png",
+    "img": "assets/handwritten/05-shadow-boxing.png?v=2",
     "natW": 272,
     "natH": 27,
     "gapAfter": 18,
@@ -723,7 +723,7 @@ export const SHEET_BLOCKS = [
   {
     "id": "soft-like-wet-cement",
     "type": "expandable",
-    "img": "assets/handwritten/06-soft-wet-cement.png",
+    "img": "assets/handwritten/06-soft-wet-cement.png?v=2",
     "natW": 276,
     "natH": 20,
     "gapAfter": 20,
@@ -994,7 +994,7 @@ export const SHEET_BLOCKS = [
   {
     "id": "store",
     "type": "expandable",
-    "img": "assets/handwritten/07-store.png",
+    "img": "assets/handwritten/07-store.png?v=2",
     "natW": 48,
     "natH": 15,
     "gapAfter": 22,
@@ -1005,7 +1005,7 @@ export const SHEET_BLOCKS = [
   {
     "id": "cv-and-education",
     "type": "static",
-    "img": "assets/handwritten/08-cv-and-education.png",
+    "img": "assets/handwritten/08-cv-and-education.png?v=2",
     "natW": 384,
     "natH": 511,
     "gapAfter": 20,
@@ -1014,13 +1014,13 @@ export const SHEET_BLOCKS = [
   {
     "id": "contacts",
     "type": "contacts",
-    "labelImg": "assets/handwritten/09-contacts-label.png",
+    "labelImg": "assets/handwritten/09-contacts-label.png?v=2",
     "labelNatW": 58,
     "labelNatH": 11,
     "links": [
       {
         "href": "mailto:sanderkupfer@gmail.com",
-        "img": "assets/handwritten/10-contact-email.png",
+        "img": "assets/handwritten/10-contact-email.png?v=2",
         "natW": 116,
         "natH": 15,
         "srText": "Email sanderkupfer@gmail.com",
@@ -1028,7 +1028,7 @@ export const SHEET_BLOCKS = [
       },
       {
         "href": "https://www.instagram.com/sandykupferpaints",
-        "img": "assets/handwritten/11-contact-ig-paints.png",
+        "img": "assets/handwritten/11-contact-ig-paints.png?v=2",
         "natW": 95,
         "natH": 11,
         "srText": "Instagram @sandykupferpaints",
@@ -1036,7 +1036,7 @@ export const SHEET_BLOCKS = [
       },
       {
         "href": "https://www.instagram.com/iluvvvlife",
-        "img": "assets/handwritten/12-contact-ig-iluvvvlife.png",
+        "img": "assets/handwritten/12-contact-ig-iluvvvlife.png?v=2",
         "natW": 64,
         "natH": 13,
         "srText": "Instagram @iluvvvlife",
