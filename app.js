@@ -77,18 +77,29 @@ function renderSheet() {
       panel.hidden = true;
 
       let rendered = false;
+      let warmed = false;
+
+      // Pre-warm first 2 lightweight thumbnails on hover so clicking opens instantaneously
+      btn.addEventListener("pointerenter", () => {
+        if (warmed || !block.items || !block.items.length) return;
+        warmed = true;
+        block.items.slice(0, 4).forEach((item) => {
+          const pre = new Image();
+          pre.decoding = "async";
+          pre.src = item.thumb || item.src;
+        });
+      });
 
       btn.addEventListener("click", () => {
         const isOpen = btn.getAttribute("aria-expanded") === "true";
         const nextOpen = !isOpen;
-        btn.setAttribute("aria-expanded", String(nextOpen));
-        symbol.textContent = nextOpen ? "–" : "+";
-        panel.hidden = !nextOpen;
-
         if (nextOpen && !rendered) {
           populatePanel(panel, block);
           rendered = true;
         }
+        btn.setAttribute("aria-expanded", String(nextOpen));
+        symbol.textContent = nextOpen ? "–" : "+";
+        panel.hidden = !nextOpen;
       });
 
       section.appendChild(btn);
@@ -150,9 +161,14 @@ function populatePanel(panel, block) {
     btn.addEventListener("click", () => openLightbox(gallery, idx));
 
     const img = document.createElement("img");
-    img.src = getOptimizedWixUrl(item.src, 1200);
+    img.src = item.thumb || getOptimizedWixUrl(item.src, 1200);
+    if (item.w && item.h) {
+      img.width = item.w;
+      img.height = item.h;
+    }
     img.alt = item.title || `${block.srText} — ${idx + 1}`;
     img.loading = idx < 4 ? "eager" : "lazy";
+    if (idx < 4) img.fetchPriority = "high";
     img.decoding = "async";
     img.addEventListener("error", () => {
       if (img.src !== item.src) img.src = item.src;
