@@ -23,9 +23,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Graphite, Spray Paint on Wood Board / 48” x 48”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/01.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/01.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/02.jpg",
@@ -33,9 +33,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic on Wood Board / 48” x 48”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/02.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/02.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/03.jpg",
@@ -43,9 +43,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic on Canvas / 60” x 72”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/03.jpg",
-        "w": 760,
-        "h": 637
+        "thumb": "assets/projects/selected-works/thumb/03.jpg?v=4",
+        "w": 1200,
+        "h": 1006
       },
       {
         "src": "assets/projects/selected-works/04.jpg",
@@ -53,9 +53,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick on Wood Board / 48” x 60”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/04.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/04.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/05.jpg",
@@ -63,9 +63,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "House Paint, Paper, Oil Stick, Oil Pastel, on Canvas / 75” x 95”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/05.jpg",
-        "w": 760,
-        "h": 506
+        "thumb": "assets/projects/selected-works/thumb/05.jpg?v=4",
+        "w": 1200,
+        "h": 799
       },
       {
         "src": "assets/projects/selected-works/06.jpg",
@@ -73,9 +73,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic on Canvas / 24” x 36”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/06.jpg",
-        "w": 608,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/06.jpg?v=4",
+        "w": 960,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/07.jpg",
@@ -83,9 +83,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Pastel on Wood Board / 36” x 48”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/07.jpg",
-        "w": 567,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/07.jpg?v=4",
+        "w": 896,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/08.jpg",
@@ -93,9 +93,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic on Wood Board / 36” x 60”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/08.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/08.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/09.jpg",
@@ -103,9 +103,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick on Wood Board / 12” x 18”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/09.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/09.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/10.jpg",
@@ -113,9 +113,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick, Oil Pastel on Wood Board / 8.5” x 11”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/10.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/10.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/11.jpg",
@@ -123,9 +123,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick, Pencil on Wood Board / 36” x 36”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/11.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/11.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/12.jpg",
@@ -133,9 +133,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic on Wood Board / 16” x 24”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/12.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/12.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/13.jpg",
@@ -143,9 +143,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick, Pencil on Wood Board / 48” x 48”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/13.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/13.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/14.jpg",
@@ -153,9 +153,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick on Wood Board / 18” x 24”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/14.jpg",
-        "w": 760,
-        "h": 570
+        "thumb": "assets/projects/selected-works/thumb/14.jpg?v=4",
+        "w": 1200,
+        "h": 900
       },
       {
         "src": "assets/projects/selected-works/15.jpg",
@@ -163,9 +163,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick on Wood Board / 36” x 48”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/15.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/15.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/16.jpg",
@@ -173,9 +173,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic Wood Board / 18” x 22”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/16.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/16.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/17.jpg",
@@ -183,9 +183,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Farewell Inferno, In Search of the Sky, 2025 / Acrylic, Oil Stick, Pencil on Wood Board / 60” x 12”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/17.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/17.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/18.jpg",
@@ -193,9 +193,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick on Wood Board / 48” x 60”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/18.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/18.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/19.jpg",
@@ -203,9 +203,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick, Pencil on Wood Board / 25” x 60”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/19.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/19.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/20.jpg",
@@ -213,9 +213,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick on Wood Board / 36” x 42”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/20.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/20.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/21.jpg",
@@ -223,9 +223,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Pastel, Pencil, on Wood Board / 20” x 16”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/21.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/21.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/22.jpg",
@@ -233,9 +233,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "House Paint, Paper, Oil Stick, Oil Pastel, Paper on Canvas / 72” x 72”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/22.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/22.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/23.jpg",
@@ -243,9 +243,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick, Pencil on Wood Board / 36” x 48”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/23.jpg",
-        "w": 760,
-        "h": 573
+        "thumb": "assets/projects/selected-works/thumb/23.jpg?v=4",
+        "w": 1200,
+        "h": 906
       },
       {
         "src": "assets/projects/selected-works/24.jpg",
@@ -253,9 +253,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "House Paint, Pencil, Oil Pastel on Canvas / 72” x 72”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/24.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/24.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/25.jpg",
@@ -263,9 +263,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "House Paint, Pencil, Oil Pastel on Canvas / 72” x 72”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/25.jpg",
-        "w": 760,
-        "h": 506
+        "thumb": "assets/projects/selected-works/thumb/25.jpg?v=4",
+        "w": 1200,
+        "h": 799
       },
       {
         "src": "assets/projects/selected-works/26.jpg",
@@ -273,9 +273,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Pastel on Canvas / 12” x 16”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/26.jpg",
-        "w": 608,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/26.jpg?v=4",
+        "w": 960,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/27.jpg",
@@ -283,9 +283,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "House Paint, Paper, Oil Stick, Oil Pastel, Wood Glue on / Plastic and Canvas / 72” x 72”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/27.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/27.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/28.jpg",
@@ -293,9 +293,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "infinity, where that does not exist. Ephemeral and pure, and vomit soaks the earth, I jump into a star and melt into the dirt, 2024 / 39.5” x 27” / Acrylic, Oil stick, Oil pastel, Colored pencil, Graphite, Dirt, Rocks, Draftsman’s paper, Sheet metal",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/28.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/28.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/29.jpg",
@@ -303,9 +303,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Marker, Pencil, Oil Pastel on Paper / 25” x 21”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/29.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/29.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/30.jpg",
@@ -313,9 +313,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Graphite on Canvas / 84” x 84”’",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/30.jpg",
-        "w": 570,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/30.jpg?v=4",
+        "w": 900,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/31.jpg",
@@ -323,9 +323,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Paper, Acrylic, Graphite, Oil Stick on Canvas / 30” x 40”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/31.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/31.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/32.jpg",
@@ -333,9 +333,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic on Wood Board / 24” x 36”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/32.jpg",
-        "w": 608,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/32.jpg?v=4",
+        "w": 960,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/33.jpg",
@@ -343,9 +343,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic Wood Board / 24” x 30”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/33.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/33.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/34.jpg",
@@ -353,9 +353,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic on Wood Board / 24” x 24”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/34.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/34.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/35.jpg",
@@ -363,9 +363,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick, Pencil on Wood Board / 12” x 16”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/35.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/35.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/36.jpg",
@@ -373,9 +373,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic on Canvas / 18” x 18”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/36.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/36.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/37.jpg",
@@ -383,9 +383,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic on Canvas / 30” x 30”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/37.jpg",
-        "w": 608,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/37.jpg?v=4",
+        "w": 960,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/38.jpg",
@@ -393,9 +393,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick on Canvas / 60” x 80”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/38.jpg",
-        "w": 760,
-        "h": 567
+        "thumb": "assets/projects/selected-works/thumb/38.jpg?v=4",
+        "w": 1200,
+        "h": 896
       },
       {
         "src": "assets/projects/selected-works/39.jpg",
@@ -403,9 +403,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "there it was in here and it stayed and I am starting to feel like a child again, 2023 / Acrylic, Oil Pastel, Assemblage on Canvas / 36” x 48”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/39.jpg",
-        "w": 608,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/39.jpg?v=4",
+        "w": 960,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/40.jpg",
@@ -413,9 +413,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Oil, Acrylic on Wood Board / 40” x 40”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/40.jpg",
-        "w": 608,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/40.jpg?v=4",
+        "w": 960,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/41.jpg",
@@ -423,9 +423,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic on Canvas / 60” x 80”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/41.jpg",
-        "w": 564,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/41.jpg?v=4",
+        "w": 891,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/42.jpg",
@@ -433,9 +433,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Chased by Aliens and Demons in Witching Hour, 2023 / Acrylic, Oil Pastel on Wood Board / 24” x 24”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/42.jpg",
-        "w": 760,
-        "h": 754
+        "thumb": "assets/projects/selected-works/thumb/42.jpg?v=4",
+        "w": 1200,
+        "h": 1191
       },
       {
         "src": "assets/projects/selected-works/43.jpg",
@@ -443,9 +443,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Pastel on Canvas / 48” x 60”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/43.jpg",
-        "w": 608,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/43.jpg?v=4",
+        "w": 960,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/44.jpg",
@@ -453,9 +453,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic on Canvas / 90” x 72”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/44.jpg",
-        "w": 696,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/44.jpg?v=4",
+        "w": 1099,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/45.jpg",
@@ -463,9 +463,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Spray Paint, Oil Stick on Canvas / 72” x 96”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/45.jpg",
-        "w": 608,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/45.jpg?v=4",
+        "w": 960,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/46.jpg",
@@ -473,9 +473,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick, Pencil on Wood Board / 12” x 18”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/46.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/46.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/47.jpg",
@@ -483,9 +483,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick on Canvas / 60” x 72”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/47.jpg",
-        "w": 610,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/47.jpg?v=4",
+        "w": 963,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/48.jpg",
@@ -493,9 +493,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic on Canvas / 48” x 48”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/48.jpg",
-        "w": 760,
-        "h": 760
+        "thumb": "assets/projects/selected-works/thumb/48.jpg?v=4",
+        "w": 1200,
+        "h": 1200
       },
       {
         "src": "assets/projects/selected-works/49.jpg",
@@ -503,9 +503,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick, Colored Pencil on Canvas / 89” x 228”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/49.jpg",
-        "w": 760,
-        "h": 453
+        "thumb": "assets/projects/selected-works/thumb/49.jpg?v=4",
+        "w": 1200,
+        "h": 715
       },
       {
         "src": "assets/projects/selected-works/50.jpg",
@@ -513,9 +513,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic, Oil Stick, HB Pencil, Sharpie on Wood Board / 18” x 32”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/50.jpg",
-        "w": 760,
-        "h": 420
+        "thumb": "assets/projects/selected-works/thumb/50.jpg?v=4",
+        "w": 1200,
+        "h": 663
       },
       {
         "src": "assets/projects/selected-works/51.jpg",
@@ -523,9 +523,9 @@ export const SHEET_BLOCKS = [
         "year": "",
         "medium": "Acrylic on Canvas / 36” x 32”",
         "dimensions": "",
-        "thumb": "assets/projects/selected-works/thumb/51.jpg",
-        "w": 760,
-        "h": 669
+        "thumb": "assets/projects/selected-works/thumb/51.jpg?v=4",
+        "w": 1200,
+        "h": 1056
       }
     ]
   },
@@ -553,9 +553,9 @@ export const SHEET_BLOCKS = [
         "year": "2026",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/never-forget/thumb/01.jpg",
-        "w": 760,
-        "h": 570
+        "thumb": "assets/projects/never-forget/thumb/01.jpg?v=4",
+        "w": 1200,
+        "h": 900
       },
       {
         "src": "assets/projects/never-forget/02.jpg",
@@ -563,9 +563,9 @@ export const SHEET_BLOCKS = [
         "year": "2026",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/never-forget/thumb/02.jpg",
-        "w": 760,
-        "h": 570
+        "thumb": "assets/projects/never-forget/thumb/02.jpg?v=4",
+        "w": 1200,
+        "h": 900
       },
       {
         "src": "assets/projects/never-forget/03.jpg",
@@ -573,9 +573,9 @@ export const SHEET_BLOCKS = [
         "year": "2026",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/never-forget/thumb/03.jpg",
-        "w": 760,
-        "h": 427
+        "thumb": "assets/projects/never-forget/thumb/03.jpg?v=4",
+        "w": 1200,
+        "h": 675
       },
       {
         "src": "assets/projects/never-forget/04.jpg",
@@ -583,9 +583,9 @@ export const SHEET_BLOCKS = [
         "year": "2026",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/never-forget/thumb/04.jpg",
-        "w": 760,
-        "h": 427
+        "thumb": "assets/projects/never-forget/thumb/04.jpg?v=4",
+        "w": 1200,
+        "h": 675
       },
       {
         "src": "assets/projects/never-forget/05.jpg",
@@ -593,9 +593,9 @@ export const SHEET_BLOCKS = [
         "year": "2026",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/never-forget/thumb/05.jpg",
-        "w": 760,
-        "h": 494
+        "thumb": "assets/projects/never-forget/thumb/05.jpg?v=4",
+        "w": 1200,
+        "h": 780
       },
       {
         "src": "assets/projects/never-forget/06.jpg",
@@ -603,9 +603,9 @@ export const SHEET_BLOCKS = [
         "year": "2026",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/never-forget/thumb/06.jpg",
-        "w": 760,
-        "h": 427
+        "thumb": "assets/projects/never-forget/thumb/06.jpg?v=4",
+        "w": 1200,
+        "h": 675
       },
       {
         "src": "assets/projects/never-forget/07.jpg",
@@ -613,9 +613,9 @@ export const SHEET_BLOCKS = [
         "year": "2026",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/never-forget/thumb/07.jpg",
-        "w": 570,
-        "h": 760
+        "thumb": "assets/projects/never-forget/thumb/07.jpg?v=4",
+        "w": 900,
+        "h": 1200
       }
     ]
   },
@@ -634,9 +634,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/shadow-boxing/thumb/01.jpg",
-        "w": 760,
-        "h": 570
+        "thumb": "assets/projects/shadow-boxing/thumb/01.jpg?v=4",
+        "w": 1200,
+        "h": 900
       },
       {
         "src": "assets/projects/shadow-boxing/02.jpg",
@@ -644,9 +644,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/shadow-boxing/thumb/02.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/shadow-boxing/thumb/02.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/shadow-boxing/03.jpg",
@@ -654,9 +654,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/shadow-boxing/thumb/03.jpg",
-        "w": 760,
-        "h": 570
+        "thumb": "assets/projects/shadow-boxing/thumb/03.jpg?v=4",
+        "w": 1200,
+        "h": 900
       },
       {
         "src": "assets/projects/shadow-boxing/04.jpg",
@@ -664,9 +664,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/shadow-boxing/thumb/04.jpg",
-        "w": 760,
-        "h": 570
+        "thumb": "assets/projects/shadow-boxing/thumb/04.jpg?v=4",
+        "w": 1200,
+        "h": 900
       },
       {
         "src": "assets/projects/shadow-boxing/05.jpg",
@@ -674,9 +674,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/shadow-boxing/thumb/05.jpg",
-        "w": 760,
-        "h": 570
+        "thumb": "assets/projects/shadow-boxing/thumb/05.jpg?v=4",
+        "w": 1200,
+        "h": 900
       },
       {
         "src": "assets/projects/shadow-boxing/06.jpg",
@@ -684,9 +684,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/shadow-boxing/thumb/06.jpg",
-        "w": 760,
-        "h": 570
+        "thumb": "assets/projects/shadow-boxing/thumb/06.jpg?v=4",
+        "w": 1200,
+        "h": 900
       },
       {
         "src": "assets/projects/shadow-boxing/07.jpg",
@@ -694,9 +694,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/shadow-boxing/thumb/07.jpg",
-        "w": 760,
-        "h": 570
+        "thumb": "assets/projects/shadow-boxing/thumb/07.jpg?v=4",
+        "w": 1200,
+        "h": 900
       },
       {
         "src": "assets/projects/shadow-boxing/08.jpg",
@@ -704,9 +704,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/shadow-boxing/thumb/08.jpg",
-        "w": 760,
-        "h": 570
+        "thumb": "assets/projects/shadow-boxing/thumb/08.jpg?v=4",
+        "w": 1200,
+        "h": 900
       },
       {
         "src": "assets/projects/shadow-boxing/09.jpg",
@@ -714,9 +714,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/shadow-boxing/thumb/09.jpg",
-        "w": 760,
-        "h": 570
+        "thumb": "assets/projects/shadow-boxing/thumb/09.jpg?v=4",
+        "w": 1200,
+        "h": 900
       }
     ]
   },
@@ -735,9 +735,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/01.jpg",
-        "w": 569,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/01.jpg?v=4",
+        "w": 899,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/02.jpg",
@@ -745,9 +745,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/02.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/02.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/03.jpg",
@@ -755,9 +755,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/03.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/03.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/04.jpg",
@@ -765,9 +765,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/04.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/04.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/05.jpg",
@@ -775,9 +775,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/05.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/05.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/06.jpg",
@@ -785,9 +785,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/06.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/06.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/07.jpg",
@@ -795,9 +795,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/07.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/07.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/08.jpg",
@@ -805,9 +805,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/08.jpg",
-        "w": 760,
-        "h": 506
+        "thumb": "assets/projects/soft-wet-cement/thumb/08.jpg?v=4",
+        "w": 1200,
+        "h": 799
       },
       {
         "src": "assets/projects/soft-wet-cement/09.jpg",
@@ -815,9 +815,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/09.jpg",
-        "w": 760,
-        "h": 506
+        "thumb": "assets/projects/soft-wet-cement/thumb/09.jpg?v=4",
+        "w": 1200,
+        "h": 799
       },
       {
         "src": "assets/projects/soft-wet-cement/10.jpg",
@@ -825,9 +825,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/10.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/10.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/11.jpg",
@@ -835,9 +835,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/11.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/11.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/12.jpg",
@@ -845,9 +845,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/12.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/12.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/13.jpg",
@@ -855,9 +855,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/13.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/13.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/14.jpg",
@@ -865,9 +865,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/14.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/14.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/15.jpg",
@@ -875,9 +875,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/15.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/15.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/16.jpg",
@@ -885,9 +885,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/16.jpg",
-        "w": 760,
-        "h": 506
+        "thumb": "assets/projects/soft-wet-cement/thumb/16.jpg?v=4",
+        "w": 1200,
+        "h": 799
       },
       {
         "src": "assets/projects/soft-wet-cement/17.jpg",
@@ -895,9 +895,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/17.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/17.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/18.jpg",
@@ -905,9 +905,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/18.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/18.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/19.jpg",
@@ -915,9 +915,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/19.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/19.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/20.jpg",
@@ -925,9 +925,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/20.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/20.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/21.jpg",
@@ -935,9 +935,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/21.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/21.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/22.jpg",
@@ -945,9 +945,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/22.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/22.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/23.jpg",
@@ -955,9 +955,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/23.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/23.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/24.jpg",
@@ -965,9 +965,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/24.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/24.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/25.jpg",
@@ -975,9 +975,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/25.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/25.jpg?v=4",
+        "w": 799,
+        "h": 1200
       },
       {
         "src": "assets/projects/soft-wet-cement/26.jpg",
@@ -985,9 +985,9 @@ export const SHEET_BLOCKS = [
         "year": "2025",
         "medium": "",
         "dimensions": "",
-        "thumb": "assets/projects/soft-wet-cement/thumb/26.jpg",
-        "w": 506,
-        "h": 760
+        "thumb": "assets/projects/soft-wet-cement/thumb/26.jpg?v=4",
+        "w": 799,
+        "h": 1200
       }
     ]
   },

@@ -113,21 +113,42 @@ function renderSheet() {
       footer.className = "contacts-group";
       footer.setAttribute("aria-label", "Contacts");
 
-      const labelImg = createSheetImg(block.labelImg, block.labelNatW, "Contacts");
-      labelImg.style.marginBottom = "4px";
-      footer.appendChild(labelImg);
+      const heading = document.createElement("p");
+      heading.className = "contacts-heading";
+      heading.textContent = "CONTACTS";
+      footer.appendChild(heading);
 
-      block.links.forEach((link) => {
-        const a = document.createElement("a");
-        a.href = link.href;
-        a.className = "contact-link";
-        if (link.external) {
-          a.target = "_blank";
-          a.rel = "noopener noreferrer";
-        }
-        a.appendChild(createSheetImg(link.img, link.natW, link.srText));
-        footer.appendChild(a);
-      });
+      const emailP = document.createElement("p");
+      emailP.className = "contact-line";
+      const emailA = document.createElement("a");
+      emailA.href = "mailto:sanderkupfer@gmail.com";
+      emailA.className = "contact-text-link";
+      emailA.textContent = "sanderkupfer@gmail.com";
+      emailP.appendChild(emailA);
+      footer.appendChild(emailP);
+
+      const ig1P = document.createElement("p");
+      ig1P.className = "contact-line";
+      ig1P.appendChild(document.createTextNode("IG: "));
+      const ig1A = document.createElement("a");
+      ig1A.href = "https://www.instagram.com/sandykupferpaints";
+      ig1A.target = "_blank";
+      ig1A.rel = "noopener noreferrer";
+      ig1A.className = "contact-text-link";
+      ig1A.textContent = "@sandykupferpaints";
+      ig1P.appendChild(ig1A);
+      footer.appendChild(ig1P);
+
+      const ig2P = document.createElement("p");
+      ig2P.className = "contact-line";
+      const ig2A = document.createElement("a");
+      ig2A.href = "https://www.instagram.com/iluvvvlife";
+      ig2A.target = "_blank";
+      ig2A.rel = "noopener noreferrer";
+      ig2A.className = "contact-text-link";
+      ig2A.textContent = "@iluvvvlife";
+      ig2P.appendChild(ig2A);
+      footer.appendChild(ig2P);
 
       root.appendChild(footer);
     }

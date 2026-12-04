@@ -188,31 +188,40 @@ body {
   letter-spacing: 0.01em;
 }
 
-/* ---------- Clickable Handwritten Contacts ---------- */
+/* ---------- Clickable Contacts (Helvetica Neue) ---------- */
 
 .contacts-group {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 4px;
+  font-family: var(--font-sans);
+  font-size: 14.5px;
+  line-height: 1.4;
+  color: var(--ink);
 }
 
-.contact-link {
-  display: inline-block;
-  padding: 2px 0;
-  border-bottom: 1px solid transparent;
-  text-decoration: none;
-  transition: border-color 150ms cubic-bezier(0.22, 1, 0.36, 1);
+.contacts-heading {
+  margin: 0 0 2px 0;
+  font-weight: 400;
+  letter-spacing: 0.02em;
 }
 
-.contact-link:hover,
-.contact-link:focus-visible {
-  border-bottom-color: var(--accent);
+.contact-line {
+  margin: 0;
 }
 
-.contact-link:hover .sheet-img,
-.contact-link:focus-visible .sheet-img {
-  filter: var(--blue-ink-filter);
+.contact-text-link {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-thickness: 1px;
+  transition: color 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.contact-text-link:hover,
+.contact-text-link:focus-visible {
+  color: var(--accent);
 }
 
 /* ---------- Quick View Lightbox (PhotoSwipe-style) ---------- */
@@ -333,8 +342,8 @@ body {
     max-width: calc(100vw - 56px);
   }
 
-  .contact-link {
-    padding: 6px 0;
+  .contact-line {
+    padding: 3px 0;
   }
 
   .lightbox {
