@@ -129,7 +129,6 @@ function renderSheet() {
 
       const ig1P = document.createElement("p");
       ig1P.className = "contact-line";
-      ig1P.appendChild(document.createTextNode("IG: "));
       const ig1A = document.createElement("a");
       ig1A.href = "https://www.instagram.com/sandykupferpaints";
       ig1A.target = "_blank";
