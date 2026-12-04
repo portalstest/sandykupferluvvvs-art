@@ -325,7 +325,16 @@ body {
   }
 
   .expand-trigger {
-    gap: 6px;
+    gap: 8px;
+    padding: 6px 0;
+  }
+
+  .expand-trigger .sheet-img {
+    max-width: calc(100vw - 56px);
+  }
+
+  .contact-link {
+    padding: 6px 0;
   }
 
   .lightbox {
